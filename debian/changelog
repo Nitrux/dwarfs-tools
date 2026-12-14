@@ -1,3 +1,9 @@
+dwarfs-tools (0.0.0) unstable; urgency=medium
+
+  * Use a placeholder version; the build script sets the upstream version.
+
+ -- Uri Herrera <uri_herrera@nxos.org>  Mon, 14 Dec 2026 10:09:36 -0600
+
 dwarfs-tools (0.15.8-3) unstable; urgency=medium
 
   * Exclude the self-extracting universal binary from dh_strip to preserve
