@@ -1,3 +1,10 @@
+dwarfs-tools (0.15.8-3) unstable; urgency=medium
+
+  * Exclude the self-extracting universal binary from dh_strip to preserve
+    its compressed payload and avoid the wrapped: bad magic error.
+
+ -- Uri Herrera <uri_herrera@nxos.org>  Mon, 14 Dec 2026 09:54:58 -0600
+
 dwarfs-tools (0.15.8-2) unstable; urgency=medium
 
   * Dispatch the universal binary through command wrappers.

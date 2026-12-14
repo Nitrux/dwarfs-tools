@@ -13,3 +13,8 @@ override_dh_auto_install:
 	install -D -m 0755 debian/wrappers/mkdwarfs debian/dwarfs-tools/usr/bin/mkdwarfs
 
 override_dh_install:
+
+# The universal executable stores its compressed payload after the ELF data.
+# Stripping removes that payload and its SQUEEZE! trailer.
+override_dh_strip:
+	dh_strip -Xdwarfs-universal
